@@ -1,11 +1,11 @@
 If the camera no longer starts, wait before throwing it out the window.
-Probably the home partition is broken but the bootloader is ok, therefore you have a last chance to restore it.
+Probably the backup partition is broken but the bootloader is ok, therefore you have a last chance to restore it.
 
 To do this, however, you need to connect the serial port and type some commands using the console.
 
 # Prepare SD card
-Probably your home partition is broken, so you need a backup copy to restore it.
-If you followed the backup procedure then you should have the mtdblock3.bin file, which is the home partition you need.
+Probably your backup partition is broken, so you need a backup copy to restore it.
+If you followed the backup procedure then you should have the mtdblock4.bin file, which is the backup partition you need.
 Copy the file to the SD card and insert it to the cam.
  
 # Physical connection
@@ -40,21 +40,21 @@ host_caps:0x3000003f
 ```
 => fatls mmc 0
             Factory.done/
-  3246161   home_y20gam.done
+  3246161   home_y21gam.done
             record/
  67108864   swapfile
             fw_upgrade/
             log/
             newhome/
- 12058624   mtdblock3.bin
+ 1245184    mtdblock4.bin
 
 3 file(s), 5 dir(s)
 ```
 
-3. Load the file mtdblock3.bin from SD to RAM memory (address 0x45000000):
+3. Load the file mtdblock4.bin from SD to RAM memory (address 0x45000000):
 ```
-=> fatload mmc 0 45000000 mtdblock3.bin
-12058624 bytes read in 1002 ms (11.5 MiB/s)
+=> fatload mmc 0 45000000 mtdblock4.bin
+1245184 bytes read in 1002 ms (11.5 MiB/s)
 ```
 
 4. Enable SPI bus and detect flash chip:
@@ -68,36 +68,37 @@ SF: Detected en25qh128 with page size 256 Bytes, erase size 64 KiB, total 16 MiB
 
 To run the last command you need 3 parameters:
 - address: the RAM address used above (45000000)
-- offset: is the offset in flash where mtdblock3 starts
+- offset: is the offset in flash where mtdblock4 starts
 
-According to the table below it's 440000
+According to the table below it's 690000 = 60000 + 1d0000 + 120000 + 340000
 ```
 root@xiaoyi:/# cat /proc/mtd
-dev:    start    size   erasesize  name
-mtd0: 00000000 00080000 00010000 "uboot"
-mtd1: 00080000 00240000 00010000 "boot"
-mtd2: 002C0000 00180000 00010000 "rootfs"
-mtd3: 00440000 00b80000 00010000 "home"
-mtd4: 00fc0000 00020000 00010000 "env"
-mtd5: 00fe0000 00010000 00010000 "mfg"
-mtd6: 00ff0000 00010000 00010000 "conf"
-mtd7: 00000000 00000000 00000000 "UDISK"
+dev:    size   erasesize  name
+mtd0: 00060000 00001000 "uboot"
+mtd1: 001d0000 00001000 "boot"
+mtd2: 00120000 00001000 "rootfs"
+mtd3: 00340000 00001000 "home"
+mtd4: 00130000 00001000 "backup"
+mtd5: 00020000 00001000 "env"
+mtd6: 00010000 00001000 "mfg"
+mtd7: 00010000 00001000 "conf"
+mtd8: 00000000 00000000 "UDISK"
 ```
-- len: len of the file mtd3block.bin
+- len: len of the file mtd4block.bin
 
-copy it from the output of the fatload command and convert it to hexadecimal (12058624 => b80000)
+copy it from the output of the fatload command and convert it to hexadecimal (1245184 => 130000)
 
 6. Erase the flash memory using parameters above:
 ```
-=> sf erase 440000 b80000
-SF: 12058624 bytes @ 0x440000 Erased: OK
+=> sf erase 690000 130000
+SF: 1245184 bytes @ 0x690000 Erased: OK
 ```
 
 7. Write the file from RAM memory to SPI flash using parameters above:
 ```
-=> sf write 45000000 440000 b80000
-device 0 offset 0x440000, size 0xb80000
-SF: 12058624 bytes @ 0x440000 time:14825 ms Written: OK
+=> sf write 45000000 690000 130000
+device 0 offset 0x690000, size 0x130000
+SF: 1245184 bytes @ 0x690000 time:14825 ms Written: OK
 ```
 
 8. Reset and cross your fingers.

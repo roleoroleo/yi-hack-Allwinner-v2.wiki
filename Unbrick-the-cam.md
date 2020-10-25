@@ -14,7 +14,9 @@ Copy the file to the SD card and insert it to the cam.
 Where are they?
 It depends on the model, on the y21ga model there are the labels.
 Example (thanks to @lassieee for the picture):
+
 ![serial](https://user-images.githubusercontent.com/4531126/95485253-c3834500-0991-11eb-9c47-abcb7c3d14fa.jpg)
+
 3. Connect the pads to a ttl-rs232/usb adapter (rx, tx and GND).
 4. Open putty with logging enabled.
 5. Switch on the cam.

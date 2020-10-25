@@ -12,9 +12,9 @@ Copy the file to the SD card and insert it to the cam.
 1. Open the cam removing screws.
 2. Find the 3 uart pads (TX, RX and GND).
 Where are they?
-It depends on the model, on the y20ga model there are the labels.
-Example:
-![serial](https://user-images.githubusercontent.com/39277388/79572296-fc1a2400-80bc-11ea-9d39-e198c67b6c6f.jpg)
+It depends on the model, on the y21ga model there are the labels.
+Example (thanks to @lassieee for the picture):
+![serial](https://user-images.githubusercontent.com/4531126/95485253-c3834500-0991-11eb-9c47-abcb7c3d14fa.jpg)
 3. Connect the pads to a ttl-rs232/usb adapter (rx, tx and GND).
 4. Open putty with logging enabled.
 5. Switch on the cam.
@@ -39,16 +39,15 @@ host_caps:0x3000003f
 2. List the content of the SD card:
 ```
 => fatls mmc 0
-            Factory.done/
-  3246161   home_y21gam.done
             record/
- 67108864   swapfile
-            fw_upgrade/
+     2502   lower_half_init.sh
+            newbackup/
+            yi-hack/
+  1245184   mtdblock4.bin
+            Factory.done/
             log/
-            newhome/
- 1245184    mtdblock4.bin
 
-3 file(s), 5 dir(s)
+2 file(s), 5 dir(s)
 ```
 
 3. Load the file mtdblock4.bin from SD to RAM memory (address 0x45000000):
@@ -102,3 +101,6 @@ SF: 1245184 bytes @ 0x690000 time:14825 ms Written: OK
 ```
 
 8. Reset and cross your fingers.
+```
+=> reset
+```

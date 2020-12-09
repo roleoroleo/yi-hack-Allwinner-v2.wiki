@@ -38,7 +38,7 @@ binary_sensor:
 When a motion is detected the sensor will turn on.
 
 ## MQTT camera
-If you want to use this feature, configure your cam as a MQTT sensor:
+If you want to use this feature, configure your cam as an MQTT sensor:
 1. Access to the web interface
 2. Go to MQTT section
 3. Enable MQTT and set the server parameters (ip, port, etc...)

@@ -9,12 +9,12 @@ PTZ is also supported for models that have it.
 
 # Event detection
 The only feature not present in ONVIF is the event detection.
-You can add it through a binary sensor or a mqtt camera
+You can add it through a binary sensor or an MQTT camera
 ## Binary sensor
-If you want to use binary sensor, configure your cam as a mqtt sensor:
+If you want to use binary sensor, configure your cam as an MQTT sensor:
 1. Access to the web interface
 2. Go to MQTT section
-3. Enable mqtt and set the server parameters (ip, port, etc...)
+3. Enable MQTT and set the server parameters (ip, port, etc...)
 4. Set the topic prefix (e.g. "home-assistant/kitchen")
 5. Set the topic suffix for motion event (e.g. "motion_detection")
 6. Set the motion start message (e.g. "ON")
@@ -38,10 +38,10 @@ binary_sensor:
 When a motion is detected the sensor will turn on.
 
 ## MQTT camera
-If you want to use this feature, configure your cam as a mqtt sensor:
+If you want to use this feature, configure your cam as a MQTT sensor:
 1. Access to the web interface
 2. Go to MQTT section
-3. Enable mqtt and set the server parameters (ip, port, etc...)
+3. Enable MQTT and set the server parameters (ip, port, etc...)
 4. Set the topic prefix (e.g. "home-assistant/kitchen")
 5. Set the topic suffix for jpeg image (e.g. "motion_detection_image")
 6. Check advanced options if you want to change qos or retain parameters.
@@ -82,7 +82,7 @@ Example:
 4. Get the videos using http get
 
 ## Web services method
-1. Wait for mqtt stop message
+1. Wait for MQTT stop message
 2. Call getlastrecordedvideo web service: http://IP-CAM:8080/cgi-bin/getlastrecordedvideo.sh
 3. See the wiki for details: https://github.com/roleoroleo/yi-hack-Allwinner/wiki/Web-services-description
 

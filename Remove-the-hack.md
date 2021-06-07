@@ -6,6 +6,8 @@ h51ga model: [unhack_h51ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinn
 
 h52ga model: [unhack_h52ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/5960144/unhack_h52ga.tar.gz)
 
+h60ga model: [unhack_h60ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/6611402/unhack_h60ga.tar.gz)
+
 r30gb model: [unhack_r30gb.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/5403578/unhack_r30gb.tar.gz)
 
 y21ga model: [unhack_y21ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/5403579/unhack_y21ga.tar.gz)

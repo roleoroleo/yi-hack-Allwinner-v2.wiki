@@ -21,6 +21,13 @@ y211ga model: [unhack_y211ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwi
 y28ga model: [unhack_y28ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/7070677/unhack_y28ga.tar.gz)
 
 1. Decompress the file into the root folder of your SD card.
+
+   Your card should appear with this structure:
+```
+|-- Factory/
+| |-- config.sh
+| |-- factory_test.sh
+```
 2. Insert the SD card into the cam.
 3. Power on the cam.
 4. Wait for a reboot (1-2 minutes).

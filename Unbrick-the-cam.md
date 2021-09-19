@@ -3,6 +3,8 @@ Probably the backup partition is broken but the bootloader is ok, therefore you 
 
 To do this, however, you need to connect the serial port and type some commands using the console.
 
+**This guide is based on model y21ga. If your model is different, please check the mtd partition table and adjust hex address as needed.**
+
 # Prepare SD card
 Probably your backup partition is broken, so you need a backup copy to restore it.
 If you followed the backup procedure then you should have the mtdblock4.bin file, which is the backup partition you need.

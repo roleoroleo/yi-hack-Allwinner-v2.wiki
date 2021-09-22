@@ -1,5 +1,7 @@
 If you want to remove the hack, use this package:
 
+b091qp model: [unhack_b091qp.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/7208846/unhack_b091qp.tar.gz)
+
 h30ga model: [unhack_h30ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/6311467/unhack_h30ga.tar.gz)
 
 h51ga model: [unhack_h51ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/6311469/unhack_h51ga.tar.gz)

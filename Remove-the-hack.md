@@ -1,4 +1,4 @@
-If you want to remove the hack, use this package:
+If you want to remove the hack and restore the cam to the factory state, use this package:
 
 b091qp model: [unhack_b091qp.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/7208846/unhack_b091qp.tar.gz)
 

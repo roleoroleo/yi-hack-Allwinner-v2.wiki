@@ -29,6 +29,10 @@ y28ga model: [unhack_y28ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinn
 |-- Factory/
 | |-- config.sh
 | |-- factory_test.sh
+|-- newbackup/
+| |-- tools/
+| | |-- wifidhcp.sh
+| |-- init.sh
 ```
 2. Insert the SD card into the cam.
 3. Power on the cam.

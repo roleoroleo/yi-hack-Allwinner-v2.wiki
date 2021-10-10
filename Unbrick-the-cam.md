@@ -28,7 +28,7 @@ Otherwise, restart from point 2.
 
 Now you have a physical connection to the cam and you can use all the uboot commands.
 
-# Restore home partition
+# Restore backup partition
 Type the following commands and check the output response:
 
 1. Enable the SD card:

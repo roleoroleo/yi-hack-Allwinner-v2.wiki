@@ -1,7 +1,14 @@
 If the camera no longer starts, wait before throwing it out the window.
-Probably the backup partition is broken but the bootloader is ok, therefore you have a last chance to restore it.
+Probably the backup partition is broken but the bootloader is ok, therefore you have a couple of chances to restore it.
 
-To do this, however, you need to connect the serial port and type some commands using the console.
+There are two different ways to unbrick the cam:
+1. The soft way doesn't need to use a soldering iron and is described here:
+
+   https://github.com/roleoroleo/yi-hack-Allwinner-v2/tree/master/unbrick
+
+2. The hard way is described  below.
+
+   But to do this, you need to connect the serial port and type some commands using the console.
 
 **This guide is based on model y21ga. If your model is different, please check the mtd partition table and adjust hex address as needed.**
 

@@ -12,7 +12,7 @@ There are two different ways to unbrick the cam:
 
    But to do this, you need to connect the serial port and type some commands using the console.
 
-**This guide is based on model y21ga. If your model is different, please check the mtd partition table and adjust hex address as needed.**
+**This guide is based on model y21ga. If your model is different, please check the mtd partition table and adjust hex addresses as needed.**
 
 # Prepare SD card
 Probably your backup partition is broken, so you need a backup copy to restore it.

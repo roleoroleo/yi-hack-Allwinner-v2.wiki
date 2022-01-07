@@ -1,5 +1,6 @@
 If the camera no longer starts, wait before throwing it out the window.
 Probably the backup partition is broken but the bootloader is ok, therefore you have a couple of chances to restore it.
+This page is also useful if you want to remove the hack and restore the cam to the factory software.
 
 There are two different ways to unbrick the cam:
 1. The soft way doesn't need to use a soldering iron and is described here:

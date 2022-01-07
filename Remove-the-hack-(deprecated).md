@@ -1,3 +1,9 @@
+This wiki page is deprecated, see this new page:
+
+https://github.com/roleoroleo/yi-hack-Allwinner-v2/wiki/Unbrick-the-cam
+
+***
+
 If you want to remove the hack and restore the cam to the factory state, use this package:
 
 b091qp model: [b091qp_unhack.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/7210713/b091qp_unhack.tar.gz)

@@ -5,7 +5,7 @@ If you want to login to a ssh session using keys and not password prompt, follow
 ssh-keygen -b 4096
 ```
 
-2. Login to your camera and create the file /home/yi-hack/.ssh/authorized_keys
+2. Login to your camera and create the file /tmp/sd/yi-hack/.ssh/authorized_keys
 ```
 touch /tmp/sd/yi-hack/.ssh/authorized_keys
 ```

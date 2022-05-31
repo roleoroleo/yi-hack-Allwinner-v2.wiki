@@ -23,4 +23,4 @@ sync
 reboot
 ```
 
-6. If you want to disable the password login, edit /home/yi-hack/script/system.sh and add the option "-s" to dropbear.
+6. If you want to disable the password login, edit /tmp/sd/yi-hack/script/system.sh and add the option "-s" to dropbear.

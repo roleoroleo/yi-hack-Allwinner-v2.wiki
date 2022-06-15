@@ -9,8 +9,7 @@ This method only applies if your cam has already been hacked.
    * Space chars are allowed
 4. When you open the SD card you will find these new files in the yi-hack folder.
 ```
-/ --- yi-hack --- bin
-              |-- configure_wifi.cfg
+/ --- yi-hack --- configure_wifi.cfg
               |-- configure_wifi.sh
               |-- startup.sh
 ```

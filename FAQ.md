@@ -16,6 +16,13 @@ If it exists the hack completed successfully.
 
 Try to open the web site and remember that the port used is 8080.
 
+The reason it doesn't work could be:
+- wrong structure of files and dirs
+- unsupported sd card
+- incorrect format (only fat32 filesystem is supported)
+- incorrect newline (use only unix type: LF)
+- hardware failure
+
 ## Why does my cam often reboot?
 
 Because when it tries to take a snapshot it requires a lot of memory and sometimes crashes.

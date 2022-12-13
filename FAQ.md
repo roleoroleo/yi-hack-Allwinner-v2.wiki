@@ -33,6 +33,7 @@ When the cam detects a motion, if the "Topic Suffix for jpeg image" is not empty
 
 ### How can I fix this problem?
 
+Check "Snapshot" and "Snapshot for recorded video" options.
 If you are not interested in snapshot, disable it. Otherwise enable swap space.
 
 ## Why motion detection doesn't work?

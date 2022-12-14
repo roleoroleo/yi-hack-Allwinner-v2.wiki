@@ -36,10 +36,6 @@ When the cam detects a motion, if the "Topic Suffix for jpeg image" is not empty
 Check "Snapshot" and "Snapshot for recorded video" options.
 If you are not interested in snapshot, disable it. Otherwise enable swap space.
 
-## Why motion detection doesn't work?
-
-Many users have reported that "motion detection" stops working if "human detection" is enabled.
-
 ## Onvif doesn't work
 
 IMHO when a standard is implemented differently by various manufacturers then it is not a standard. So it depends on the software implementation on the client and on the camera. Use Onvif Device Manager as a test client to check if the service is running. If it's working with ODM but it's not working with your NVR/software I can't help you.

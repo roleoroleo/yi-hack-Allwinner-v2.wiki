@@ -1,5 +1,5 @@
 If you want to backup your firmware without connect a serial cable, use this package:
-[backup.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner/files/4593802/backup.tar.gz)
+[backup.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/11959592/backup.tar.gz)
 
 1. Decompress the file in the root folder of your SD card.
 

@@ -1,6 +1,6 @@
 **Now you can change WiFi credentials from the hack webui**
 
-If you wanto to change WiFi ssid and password without using the Yi app, you can do it with an SD card.
+If you want to change WiFi ssid and password without using the Yi app, you can do it with an SD card.
 This method only applies if your cam has already been hacked.
 
 1. Remove power from the cam.

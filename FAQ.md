@@ -2,6 +2,8 @@ Below a list of faq collected in recent years:
 
 ## I can't hack the cam. When I follow the hack procedure, nothing happens.
 
+Check if you are using the version that matches your model.
+
 Change the SD card and try again the procedure.
 
 Are you using a different power adapter or cable? Try the original.
@@ -14,7 +16,7 @@ Check if the sd card contains a folder called "Factory.done".
 
 If it exists the hack completed successfully.
 
-Try to open the web site and remember that the port used is 80.
+Try to open the web site and remember that the default port used is 80.
 
 The reason it doesn't work could be:
 - wrong structure of files and dirs
@@ -35,6 +37,8 @@ When the cam detects a motion, if the "Topic Suffix for jpeg image" is not empty
 
 Check "Snapshot" and "Snapshot for recorded video" options.
 If you are not interested in snapshot, disable it. Otherwise enable swap space.
+Or try to force low resolution snapshot, it uses less memory.
+Try to disable "Kernel tuning" option.
 
 ## Onvif doesn't work
 

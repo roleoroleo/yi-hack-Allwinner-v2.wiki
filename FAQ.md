@@ -27,7 +27,7 @@ The reason it doesn't work could be:
 
 ## Why does my cam often reboot?
 
-Because when it tries to take a snapshot it requires a lot of memory and sometimes crashes.
+The most likely reason is that when it tries to take a snapshot it requires a lot of memory and sometimes crashes.
 
 ### Why does my cam reboot when it detects a motion?
 
@@ -38,7 +38,8 @@ When the cam detects a motion, if the "Topic Suffix for jpeg image" is not empty
 Check "Snapshot" and "Snapshot for recorded video" options.
 If you are not interested in snapshot, disable it. Otherwise enable swap space.
 Or try to force low resolution snapshot, it uses less memory.
-Try to disable "Kernel tuning" option.
+
+If the snapshot is not your problem, try to disable "Kernel tuning" option.
 
 ## Onvif doesn't work
 

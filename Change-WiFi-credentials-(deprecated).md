@@ -4,7 +4,7 @@ If you want to change WiFi ssid and password without using the Yi app, you can d
 This method only applies if your cam has already been hacked.
 
 1. Remove power from the cam.
-2. Download the following archive [sdwifi.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/9003090/sdwifi.tar.gz) and decompress it to a FAT32 formatted SD card in the folder "yi-hack"; don't clean the SD card, it must contain both the hack (already applied) and this decompressed archive.
+2. Download the following archive [sdwifi.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner-v2/files/15275311/sdwifi.tar.gz) and decompress it to a FAT32 formatted SD card in the folder "yi-hack"; don't clean the SD card, it must contain both the hack (already applied) and this decompressed archive.
 3. Edit the file configure_wifi.cfg according to your needs. Pay attention to the special chars:
    * Use only the following special chars: \ | ! " $ % & / ( ) ' ? ^ [ ] @ < > , ; . : - _
    * Don't use double quote " around ssid and psk
